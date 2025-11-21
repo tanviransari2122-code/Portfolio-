@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tanvir Ansari — Portfolio Card</title>
+  <style>
+    :root{
+      --bg:#1f2933;
+      --card:#d6f2ea;
+      --accent:#2f5b2f;
+      --muted:#6b7178;
+      --white:#ffffff;
+      --glass: rgba(255,255,255,0.06);
+      font-family: Inter, "Segoe UI", Roboto, system-ui, -apple-system, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#0f1720 0%, #222831 100%);color:var(--white)}
+    .wrap{
+      min-height:100vh;
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      padding:32px;
+      box-sizing:border-box;
+    }
+    .card{
+      width:100%;
+      max-width:980px;
+      display:grid;
+      grid-template-columns: 330px 1fr;
+      gap:20px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.01));
+      border-radius:18px;
+      box-shadow: 0 10px 30px rgba(2,6,23,0.6);
+      overflow:hidden;
+      border:1px solid rgba(255,255,255,0.03);
+    }
+
+    /* left column */
+    .left{
+      background: linear-gradient(180deg, #cff8ee 0%, #c8f0e6 100%);
+      padding:26px;
+      color:#14301f;
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+    .logo{
+      height:72px;
+      width:100%;
+      display:flex;
+      align-items:center;
+      justify-content:flex-start;
+      gap:12px;
+    }
+    .logo .badge{
+      background:#e74c3c;
+      color:#fff;
+      padding:8px 12px;
+      border-radius:8px;
+      font-weight:700;
+      font-size:13px;
+      letter-spacing:0.6px;
+    }
+    .name{
+      font-size:20px;
+      font-weight:800;
+      letter-spacing:0.6px;
+    }
+    .title{
+      font-size:12px;
+      opacity:0.9;
+      margin-top:-4px;
+    }
+    .summary{
+      font-size:13px;
+      line-height:1.45;
+      color:#16382b;
+    }
+    .contact{
+      background: rgba(0,0,0,0.03);
+      padding:12px;
+      border-radius:10px;
+      font-size:13px;
+      color:#062515;
+    }
+    .contact a{color:inherit;text-decoration:none;display:block;margin-top:6px;font-weight:600}
+    .left-footer{
+      margin-top:auto;
+      font-size:11px;
+      color:#09351f;
+    }
+
+    /* right column */
+    .right{
+      padding:28px;
+      background:linear-gradient(180deg, rgba(0,0,0,0.12), transparent 40%);
+      color:var(--white);
+      display:flex;
+      flex-direction:column;
+      gap:18px;
+    }
+    .section-title{
+      display:inline-block;
+      background:var(--accent);
+      color:#fff;
+      padding:8px 12px;
+      border-radius:6px;
+      font-weight:700;
+      letter-spacing:0.6px;
+      margin-bottom:6px;
+      font-size:14px;
+    }
+    .work, .edu, .skills, .tech {
+      background: var(--glass);
+      padding:14px;
+      border-radius:10px;
+      font-size:13px;
+      color:var(--white);
+    }
+    .work ul, .edu ul {margin:8px 0 0 18px;padding:0}
+    .skills-list{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+    .skill-badge{
+      padding:6px 10px;
+      border-radius:999px;
+      background:rgba(255,255,255,0.06);
+      border:1px solid rgba(255,255,255,0.03);
+      font-size:12px;
+    }
+    .tech pre{
+      margin:0;
+      white-space:pre-wrap;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace;
+      font-size:13px;
+    }
+
+    .actions{
+      display:flex;
+      gap:10px;
+      margin-top:8px;
+    }
+    .btn{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      padding:10px 14px;
+      border-radius:10px;
+      text-decoration:none;
+      font-weight:700;
+      font-size:13px;
+      transition:transform .12s ease;
+    }
+    .btn:active{transform:translateY(1px)}
+    .btn-primary{background:#1f9d77;color:#fff}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.08);color:#fff}
+
+    /* responsive */
+    @media (max-width:880px){
+      .card{grid-template-columns: 1fr; max-width:720px;}
+      .left{order:2}
+      .right{order:1}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card" role="region" aria-label="Portfolio card for Tanvir Ansari">
+      <div class="left" aria-hidden="false">
+        <div class="logo">
+          <div class="badge">FREELANCE</div>
+        </div>
+
+        <div>
+          <div class="name">MD TANVIR ANSARI</div>
+          <div class="title">Freelance Content Writer • Technical & SEO Writer</div>
+        </div>
+
+        <div class="summary">
+          Creative and detail-oriented freelance content writer with experience producing high-quality, SEO-friendly content across technology, health, travel and lifestyle topics. Passionate about storytelling, research, and delivering clear, readable copy that helps brands connect with their audience.
+        </div>
+
+        <div class="contact" aria-label="Contact information">
+          <!-- Please verify the values below; they were inferred from the resume image -->
+          <div><strong>Phone:</strong> <a href="tel:+917258962581">+91 7258962581</a></div>
+          <div><strong>Email:</strong> <a href="mailto:tanviransari1212@gmail.com">tanviransari1212@gmail.com</a></div>
+          <div><strong>Website:</strong> <a href="https://www.freelancer.com" target="_blank" rel="noopener">freelancer.com</a></div>
+          <div style="margin-top:6px;"><strong>Location:</strong> Shivneri Building, Sion-Dharavi, Mumbai — 400017, Maharashtra, India</div>
+        </div>
+
+        <div class="left-footer">
+          <div style="font-weight:700;margin-bottom:6px">Availability</div>
+          <div>Open to freelance writing, content editing, technical writing & SEO projects.</div>
+        </div>
+      </div>
+
+      <div class="right">
+        <div>
+          <div class="section-title">Work Experience</div>
+          <div class="work">
+            <strong>Freelance Content Writer</strong> — Diverse topics: Technology, Health, Travel, Lifestyle. 
+            <ul>
+              <li>SEO-driven content: keyword research, optimization and driving traffic.</li>
+              <li>Technical accuracy: fact-checking and correct technical terminology.</li>
+              <li>Client collaboration: delivering to deadlines and incorporating feedback.</li>
+              <li>Time management: juggling multiple projects without compromising quality.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Education</div>
+          <div class="edu">
+            <ul>
+              <li><strong>Mumbai University</strong> — FY B.Sc. IT (Bachelor of Science in Information Technology). (Present — 2024/25)</li>
+              <li><strong>HSC:</strong> Patliputra College, Patna, Bihar — Pass (~70%).</li>
+              <li><strong>SSC:</strong> KLS College, Nawada, Bihar — Pass (~81%).</li>
+            </ul>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Skills</div>
+          <div class="skills">
+            <div class="skills-list" aria-hidden="false">
+              <div class="skill-badge">Copywriting</div>
+              <div class="skill-badge">Proofreading</div>
+              <div class="skill-badge">Editing</div>
+              <div class="skill-badge">Brand Development</div>
+              <div class="skill-badge">SEO</div>
+              <div class="skill-badge">Technical Writing</div>
+              <div class="skill-badge">Social Media Content</div>
+              <div class="skill-badge">Research</div>
+              <div class="skill-badge">Time Management</div>
+              <div class="skill-badge">Web Content</div>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <div class="section-title">Technical Skills</div>
+          <div class="tech">
+            <pre>
+Programming: C, C++, Java, Python
+Databases: MS Access, SQL, MySQL
+Tools: SEO tools, content editors, documentation
+            </pre>
+          </div>
+        </div>
+
+        <div style="margin-top:4px">
+          <div class="section-title">Extras</div>
+          <div class="work" style="padding:12px;">
+            <strong>Additional:</strong> Content strategy, on-page SEO best practices, CMS publishing, client communication.
+          </div>
+
+          <div class="actions" style="margin-top:12px">
+            <a class="btn btn-primary" href="#" onclick="alert('Download not enabled in demo.');return false;">Download CV</a>
+            <a class="btn btn-ghost" href="mailto:tanviransari1212@gmail.com">Contact</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- 
+    NOTE: I inferred the phone, email, and some percentages from the screenshot you provided.
+    Please open this file and update the contact details and any percentages/education text
+    to match exactly what you want to show on your portfolio card.
+  -->
+</body>
+</html>
